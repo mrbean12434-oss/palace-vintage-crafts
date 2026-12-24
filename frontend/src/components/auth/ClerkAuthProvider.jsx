@@ -31,6 +31,10 @@ export default function ClerkAuthProvider({ children }) {
   // Clerk components crash if they ever render without <ClerkProvider>.
   useEffect(() => {
     let cancelled = false;
+    if (!BACKEND_URL) {
+      setUnavailable(true);
+      return () => { cancelled = true; };
+    }
     const load = async (attempt = 0) => {
       try {
         const cfg = await (await fetch(`${BACKEND_URL}/api/clerk/config`)).json();
@@ -51,9 +55,18 @@ export default function ClerkAuthProvider({ children }) {
   );
 
   if (!config) {
-    if (process.env.NODE_ENV === "development") return app;
-    if (unavailable) return <p style={{ padding: 24 }}>Sign-in is unavailable right now. Refresh the page to try again.</p>;
-    return null;
+    return (
+      <>
+        {unavailable && (
+          <p role="status" style={{ padding: 12, textAlign: "center" }}>
+            {BACKEND_URL
+              ? "Sign-in is unavailable right now. Refresh the page to try again."
+              : "Shop data and sign-in need a backend. Set REACT_APP_BACKEND_URL in Vercel to your backend's public URL, then redeploy."}
+          </p>
+        )}
+        {app}
+      </>
+    );
   }
 
   return (
