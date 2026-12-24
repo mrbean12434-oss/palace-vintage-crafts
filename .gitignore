@@ -36,6 +36,8 @@ frontend/build/
 .env.*
 *.env
 *.env.*
+*credentials*.env
+atlas-credentials.env
 *token.json*
 *credentials.json*
 
