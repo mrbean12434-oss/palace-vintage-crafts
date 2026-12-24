@@ -1,3 +1,4 @@
+import { useEffect, useState } from "react";
 import { useLocation } from "react-router-dom";
 import { MessageCircle } from "lucide-react";
 import { CONTACT } from "../../data/content";
@@ -5,10 +6,29 @@ import { CONTACT } from "../../data/content";
 const HREF = `https://wa.me/${CONTACT.whatsapp}?text=${encodeURIComponent("Hello Palace Vintage Crafts, I have a question.")}`;
 const HIDDEN = ["/admin", "/sign-in", "/sign-up"];
 
-// Stays in the corner of every public page. Bottom-left, so it never covers the notices on the right.
+// Keep the floating shortcut out of the contact details and footer.
 export const WhatsAppButton = () => {
   const { pathname } = useLocation();
-  if (HIDDEN.some((p) => pathname.startsWith(p))) return null;
+  const [showFloating, setShowFloating] = useState(true);
+
+  useEffect(() => {
+    if (typeof IntersectionObserver === "undefined") return undefined;
+    const targets = [document.getElementById("contact"), document.querySelector("footer")].filter(Boolean);
+    if (!targets.length) return undefined;
+
+    const visibleTargets = new Set();
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach((entry) => {
+        if (entry.isIntersecting) visibleTargets.add(entry.target);
+        else visibleTargets.delete(entry.target);
+      });
+      setShowFloating(visibleTargets.size === 0);
+    }, { threshold: 0.01 });
+    targets.forEach((target) => observer.observe(target));
+    return () => observer.disconnect();
+  }, []);
+
+  if (HIDDEN.some((p) => pathname.startsWith(p)) || !showFloating) return null;
   return (
     <a
       href={HREF}

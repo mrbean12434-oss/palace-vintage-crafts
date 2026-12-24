@@ -3,8 +3,8 @@ import { useEffect } from "react";
 const SITE = "Palace Vintage Crafts";
 const SITE_URL = process.env.REACT_APP_SITE_URL;
 const DEFAULTS = {
-  title: "Vintage Furniture, Antiques & Old Doors | Palace Vintage Crafts",
-  description: "Shop vintage and antique furniture, old doors, lighting, jewelry, art and decor at Palace Vintage Crafts. Browse the catalog and make an offer on any piece.",
+  title: "Palace Vintage Crafts | Jodhpur",
+  description: "Explore Palace Vintage Crafts' handcrafted furniture in Jodhpur, including carved wooden consoles, cabinets, and architectural woodwork.",
 };
 
 const setMeta = (selector, content) => document.head.querySelector(selector)?.setAttribute("content", content);

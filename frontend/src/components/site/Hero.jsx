@@ -32,7 +32,7 @@ export const Hero = () => {
             <MaskLines lines={["The most", <em key="e" className="text-[#DFCA9D] font-normal">beautiful</em>, "things on earth."]} delay={0.3} />
           </h1>
           <motion.p initial={{ opacity: 0, y: 16 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 1, delay: 1, ease: EASE }} className="mt-8 max-w-md text-sm sm:text-base text-stone-300 leading-relaxed">
-            Antique furniture, fine jewelry, vintage fashion and art from trusted dealers around the world — authenticated, insured and delivered with care.
+            Handcrafted wooden furniture shaped by traditional carving, thoughtful design, and the care of skilled hands.
           </motion.p>
           <motion.div initial={{ opacity: 0, y: 16 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 1, delay: 1.15, ease: EASE }} className="mt-10 flex flex-wrap gap-4">
             <a href="#new" data-testid="hero-shop-btn" className="btn-gold group">Shop New Arrivals <ArrowRight className="w-4 h-4 transition-transform duration-300 group-hover:translate-x-1" /></a>
