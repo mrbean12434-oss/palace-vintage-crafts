@@ -1,0 +1,24 @@
+# Palace Vintage Crafts
+
+> An online shop for vintage and antique pieces: furniture, old doors and architectural pieces, lighting, decor and objects, jewelry and watches, fine art and fashion.
+
+Visitors browse the catalog, open any piece for photos and details, save favourites, and send the owner an offer on a piece.
+
+## Pages
+
+- [Home](/): new arrivals, the featured piece, categories and reduced pieces
+- [Catalog](/shop): every piece, with category filters and search
+- [Furniture](/shop?category=Furniture): vintage and antique furniture
+- [Doors & Architectural](/shop?category=Doors%20%26%20Architectural): old doors and architectural pieces
+- [Lighting](/shop?category=Lighting): vintage and antique lighting
+- [Decor & Objects](/shop?category=Decor%20%26%20Objects): decorative objects
+- [Jewelry & Watches](/shop?category=Jewelry%20%26%20Watches): vintage jewelry and watches
+- [Fine Art](/shop?category=Fine%20Art): paintings and sculpture
+- [Fashion](/shop?category=Fashion): vintage fashion
+- [Sale](/shop?sale=1): reduced pieces
+
+## Contact
+
+- Address: Junavo Ki Dhani, Basni Phase 1
+- Phone: +91 9460467734
+- Email: palacevintagecrafts@gmail.com

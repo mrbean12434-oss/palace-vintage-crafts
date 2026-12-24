@@ -1,0 +1,339 @@
+{
+  "project_name": "Palace Vintage Crafts",
+  "app_type": "landing_page",
+  "concept_and_direction": {
+    "archetype": "ARCHETYPE 5: LUXURY & EDITORIAL HERITAGE (Inspired by 1stdibs high-end marketplace)",
+    "description": "High-end luxury vintage and antique marketplace recreating the iconic editorial authority of 1stdibs under the brand 'Palace Vintage Crafts'. Combines museum-grade typography, warm off-white and charcoal contrast, generous spacing, kinetic typography reveal, smooth Lenis momentum, and curated product storytelling.",
+    "emotional_tone": "Curated, Timeless, Aristocratic, Reassuringly Authentic",
+    "theme": "Light theme dominant with dark charcoal anchors, warm alabaster canvas (#FBF9F5) and deep vintage obsidian (#111110) contrast"
+  },
+  "typography": {
+    "google_fonts_import": "https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..900;1,6..96,400..900&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap",
+    "font_family_heading": "'Bodoni Moda', 'Playfair Display', Georgia, serif",
+    "font_family_sans": "'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif",
+    "font_family_mono": "'JetBrains Mono', monospace",
+    "hierarchy": {
+      "hero_title": "text-4xl sm:text-5xl lg:text-6xl font-normal tracking-tight font-serif text-stone-900 leading-[1.08]",
+      "section_h2": "text-2xl sm:text-3xl lg:text-4xl font-normal tracking-tight font-serif text-stone-900",
+      "sub_h3": "text-xl sm:text-2xl font-serif text-stone-900",
+      "card_h4": "text-base sm:text-lg font-medium text-stone-900",
+      "eyebrow_label": "text-xs uppercase tracking-[0.22em] font-sans font-semibold text-stone-500",
+      "price_tag": "text-sm sm:text-base font-serif font-medium text-stone-900",
+      "body_text": "text-sm sm:text-base font-sans text-stone-600 leading-relaxed",
+      "fine_print": "text-xs text-stone-400 font-sans"
+    }
+  },
+  "colors": {
+    "palette": {
+      "canvas_bg": "#FAF8F5",
+      "canvas_surface": "#FFFFFF",
+      "canvas_warm_card": "#F5F2EB",
+      "canvas_dark": "#121211",
+      "canvas_dark_surface": "#1B1B1A",
+      "primary_obsidian": "#141413",
+      "gold_accent": "#B89658",
+      "gold_accent_light": "#DFCA9D",
+      "gold_accent_dark": "#8C6F38",
+      "border_subtle": "rgba(20, 20, 19, 0.08)",
+      "border_dark": "rgba(255, 255, 255, 0.12)",
+      "text_main": "#1A1918",
+      "text_muted": "#6E6B65",
+      "text_subtle": "#9E9A92",
+      "sale_badge_bg": "#8C2220",
+      "sale_badge_text": "#FFFFFF"
+    },
+    "guidelines": "Never use pure #000000. All dark tones are warm charcoal-obsidian. Use antique gold (#B89658) as an intentional highlight on badges, icons, and CTA rings."
+  },
+  "brand_identity_and_logo": {
+    "brand_name": "Palace Vintage Crafts",
+    "tagline": "The Premier Destination for Extraordinary Antiques, Vintage Jewels & Rare Decor",
+    "svg_logo_mark": "<svg viewBox='0 0 32 32' fill='none' class='w-7 h-7 text-stone-900'><path d='M16 2L6 8V24L16 30L26 24V8L16 2Z' stroke='currentColor' stroke-width='1.5'/><path d='M16 6L22 10.5V21.5L16 25L10 21.5V10.5L16 6Z' stroke='currentColor' stroke-width='1.2' stroke-dasharray='1.5 1.5'/><circle cx='16' cy='16' r='3' fill='#B89658'/></svg>",
+    "favicon_instruction": "Inject SVG favicon into public/index.html or dynamic link element using Palace Vintage Crafts royal arch hexagon crest."
+  },
+  "image_curated_assets": {
+    "hero_background_desktop": "https://images.unsplash.com/photo-1758380742318-4074cce52ec4?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2Njd8MHwxfHNlYXJjaHwyfHxsdXh1cnklMjB2aW50YWdlJTIwYW50aXF1ZSUyMGZ1cm5pdHVyZSUyMGludGVyaW9yfGVufDB8fHx8MTc5ODAyNjgwMHww&ixlib=rb-4.1.0&q=85",
+    "hero_secondary_accent": "https://images.unsplash.com/photo-1582901109033-8aad6fed8168?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2Njd8MHwxfHNlYXJjaHwzfHxsdXh1cnklMjB2aW50YWdlJTIwYW50aXF1ZSUyMGZ1cm5pdHVyZSUyMGludGVyaW9yfGVufDB8fHx8MTc5ODAyNjgwMHww&ixlib=rb-4.1.0&q=85",
+    "daily_edit_spotlight": "https://images.unsplash.com/photo-1730652201845-095193ddb555?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDQ2NDF8MHwxfHNlYXJjaHwxfHxhbnRpcXVlJTIwYXJ0JTIwcGFpbnRpbmclMjBkZWNvciUyMHNjdWxwdHVyZXxlbnwwfHx8fDE3OTgwMjY4MDB8MA&ixlib=rb-4.1.0&q=85",
+    "products_new_arrivals": [
+      {
+        "id": "prod-1",
+        "title": "Pair of 19th-Century French Gilt Bronze & Cut Crystal Sconces",
+        "origin": "Paris, circa 1885",
+        "price": "$4,850",
+        "dealer": "Galerie de Versailles",
+        "category": "Lighting",
+        "image": "https://images.unsplash.com/photo-1775346098886-72ab6697b331?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDQ2NDF8MHwxfHNlYXJjaHw0fHxhbnRpcXVlJTIwYXJ0JTIwcGFpbnRpbmclMjBkZWNvciUyMHNjdWxwdHVyZXxlbnwwfHx8fDE3OTgwMjY4MDB8MA&ixlib=rb-4.1.0&q=85"
+      },
+      {
+        "id": "prod-2",
+        "title": "Art Deco Platinum, 3.42ct Old Mine Diamond Solitaire Ring",
+        "origin": "London, circa 1928",
+        "price": "$18,500",
+        "dealer": "Mayfair Heritage Jewels",
+        "category": "Jewelry",
+        "image": "https://images.unsplash.com/photo-1611955167811-4711904bb9f8?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjAzNDR8MHwxfHNlYXJjaHwxfHx2aW50YWdlJTIwZmluZSUyMGpld2VscnklMjBkaWFtb25kJTIwZ29sZHxlbnwwfHx8fDE3OTgwMjY4MDB8MA&ixlib=rb-4.1.0&q=85"
+      },
+      {
+        "id": "prod-3",
+        "title": "Mid-Century Italian Burl Walnut & Marble Console Table",
+        "origin": "Milan, attributed to Osvaldo Borsani, 1954",
+        "price": "$9,200",
+        "dealer": "Studio Antichità",
+        "category": "Furniture",
+        "image": "https://images.unsplash.com/photo-1460776960860-7adc30a4e69d?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2Njd8MHwxfHNlYXJjaHwxfHxsdXh1cnklMjB2aW50YWdlJTIwYW50aXF1ZSUyMGZ1cm5pdHVyZSUyMGludGVyaW9yfGVufDB8fHx8MTc5ODAyNjgwMHww&ixlib=rb-4.1.0&q=85"
+      },
+      {
+        "id": "prod-4",
+        "title": "Belle Époque Natural Saltwater Pearl & Diamond Drop Choker",
+        "origin": "Vienna, circa 1905",
+        "price": "$24,000",
+        "dealer": "Kaiserliche Antiquitäten",
+        "category": "Jewelry",
+        "image": "https://images.pexels.com/photos/36536669/pexels-photo-36536669.png?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+      },
+      {
+        "id": "prod-5",
+        "title": "18th-Century Italian Neoclassical Carved Marble Portrait Bust",
+        "origin": "Florence, School of Canova",
+        "price": "$14,500",
+        "dealer": "Accademia Antiques",
+        "category": "Art",
+        "image": "https://images.pexels.com/photos/31701466/pexels-photo-31701466.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+      },
+      {
+        "id": "prod-6",
+        "title": "Louis XVI Style Carved Giltwood & Tapestry Bergère Armchair",
+        "origin": "France, 19th Century",
+        "price": "$6,400",
+        "dealer": "Le Marais Salons",
+        "category": "Furniture",
+        "image": "https://images.unsplash.com/photo-1582901109033-8aad6fed8168?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2Njd8MHwxfHNlYXJjaHwzfHxsdXh1cnklMjB2aW50YWdlJTIwYW50aXF1ZSUyMGZ1cm5pdHVyZSUyMGludGVyaW9yfGVufDB8fHx8MTc5ODAyNjgwMHww&ixlib=rb-4.1.0&q=85"
+      }
+    ],
+    "bento_trending_collections": [
+      {
+        "id": "col-1",
+        "title": "End of Year Curators' Reserve",
+        "subtitle": "Up to 30% off rare museum-grade antiquities and authenticated masters",
+        "tag": "Limited Curation",
+        "span": "col-span-1 md:col-span-8 row-span-2",
+        "image": "https://images.pexels.com/photos/15388023/pexels-photo-15388023.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+      },
+      {
+        "id": "col-2",
+        "title": "Spectacular Fine Jewelry",
+        "subtitle": "Art Deco, Victorian & Edwardian signed pieces from Cartier and Boucheron",
+        "tag": "Estate Heirlooms",
+        "span": "col-span-1 md:col-span-4 row-span-1",
+        "image": "https://images.unsplash.com/photo-1631832721838-44118cd1fad8?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjAzNDR8MHwxfHNlYXJjaHwzfHx2aW50YWdlJTIwZmluZSUyMGpld2VscnklMjBkaWFtb25kJTIwZ29sZHxlbnwwfHx8fDE3OTgwMjY4MDB8MA&ixlib=rb-4.1.0&q=85"
+      },
+      {
+        "id": "col-3",
+        "title": "Alpine & St. Moritz Chalet Chic",
+        "subtitle": "Shearling, carved Black Forest oak & rustic mid-century horn decor",
+        "tag": "Seasonal Style",
+        "span": "col-span-1 md:col-span-4 row-span-1",
+        "image": "https://images.unsplash.com/photo-1668199780065-ac281a40435b?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2Njd8MHwxfHNlYXJjaHw0fHxsdXh1cnklMjB2aW50YWdlJTIwYW50aXF1ZSUyMGZ1cm5pdHVyZSUyMGludGVyaW9yfGVufDB8fHx8MTc5ODAyNjgwMHww&ixlib=rb-4.1.0&q=85"
+      },
+      {
+        "id": "col-4",
+        "title": "The Holiday Gift Vault",
+        "subtitle": "Intimate bronzes, vintage silver cocktail shakers & rare first-edition folios",
+        "tag": "Gift Edit",
+        "span": "col-span-1 md:col-span-12 row-span-1",
+        "image": "https://images.pexels.com/photos/36536678/pexels-photo-36536678.png?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+      }
+    ],
+    "category_tiles": [
+      {
+        "name": "Furniture",
+        "count": "34,200+ pieces",
+        "image": "https://images.pexels.com/photos/21612522/pexels-photo-21612522.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+      },
+      {
+        "name": "Lighting",
+        "count": "12,800+ fixtures",
+        "image": "https://images.unsplash.com/photo-1775346098886-72ab6697b331?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDQ2NDF8MHwxfHNlYXJjaHw0fHxhbnRpcXVlJTIwYXJ0JTIwcGFpbnRpbmclMjBkZWNvciUyMHNjdWxwdHVyZXxlbnwwfHx8fDE3OTgwMjY4MDB8MA&ixlib=rb-4.1.0&q=85"
+      },
+      {
+        "name": "Decor & Objects",
+        "count": "28,400+ curiosities",
+        "image": "https://images.pexels.com/photos/15388022/pexels-photo-15388022.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+      },
+      {
+        "name": "Jewelry & Watches",
+        "count": "19,500+ treasures",
+        "image": "https://images.unsplash.com/photo-1725918319277-bde4167ffb22?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjAzNDR8MHwxfHNlYXJjaHwyfHx2aW50YWdlJTIwZmluZSUyMGpld2VscnklMjBkaWFtb25kJTIwZ29sZHxlbnwwfHx8fDE3OTgwMjY4MDB8MA&ixlib=rb-4.1.0&q=85"
+      },
+      {
+        "name": "Fine Art",
+        "count": "21,100+ originals",
+        "image": "https://images.unsplash.com/photo-1602669277449-5a7484aa0619?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDQ2NDF8MHwxfHNlYXJjaHwyfHxhbnRpcXVlJTIwYXJ0JTIwcGFpbnRpbmclMjBkZWNvciUyMHNjdWxwdHVyZXxlbnwwfHx8fDE3OTgwMjY4MDB8MA&ixlib=rb-4.1.0&q=85"
+      },
+      {
+        "name": "Haute Couture & Fashion",
+        "count": "9,700+ garments",
+        "image": "https://images.unsplash.com/photo-1607869549913-c73078fde439?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjAzNDR8MHwxfHNlYXJjaHw0fHx2aW50YWdlJTIwZmluZSUyMGpld2VscnklMjBkaWFtb25kJTIwZ29sZHxlbnwwfHx8fDE3OTgwMjY4MDB8MA&ixlib=rb-4.1.0&q=85"
+      }
+    ],
+    "todays_top_deals": [
+      {
+        "id": "deal-1",
+        "title": "Venetian Baroque Hand-Carved Gilded Console with Rosso Verona Top",
+        "original_price": "$12,000",
+        "deal_price": "$8,400",
+        "discount": "30% OFF",
+        "timeLeft": "09:42:15",
+        "image": "https://images.pexels.com/photos/15388023/pexels-photo-15388023.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+      },
+      {
+        "id": "deal-2",
+        "title": "Victorian 18K Yellow Gold & Burmese Ruby Cluster Bracelet",
+        "original_price": "$7,500",
+        "deal_price": "$5,250",
+        "discount": "30% OFF",
+        "timeLeft": "14:18:03",
+        "image": "https://images.unsplash.com/photo-1631832721838-44118cd1fad8?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjAzNDR8MHwxfHNlYXJjaHwzfHx2aW50YWdlJTIwZmluZSUyMGpld2VscnklMjBkaWFtb25kJTIwZ29sZHxlbnwwfHx8fDE3OTgwMjY4MDB8MA&ixlib=rb-4.1.0&q=85"
+      },
+      {
+        "id": "deal-3",
+        "title": "19th Century Grand Tour Bronze of Dying Gaul on Belgian Black Marble",
+        "original_price": "$5,900",
+        "deal_price": "$4,100",
+        "discount": "30% OFF",
+        "timeLeft": "04:55:40",
+        "image": "https://images.pexels.com/photos/31701466/pexels-photo-31701466.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+      }
+    ]
+  },
+  "site_structure_and_components": {
+    "sections": [
+      {
+        "order": 1,
+        "name": "AnnouncementBar",
+        "content": "Comping 1stdibs hallmark: 'The Winter Curators' Event: Enjoy up to 30% off selected 18th–20th Century Masterpieces | Complimentary White Glove Global Delivery with Code: PALACE30'",
+        "data_testid": "announcement-bar"
+      },
+      {
+        "order": 2,
+        "name": "HeaderAndNavigation",
+        "description": "Sticky luxury nav with crystal glass blur, brand monogram logo 'Palace Vintage Crafts', omni-search input with instant live filters/suggestions modal, main category navigation ribbon (Furniture, Lighting, Decor & Objects, Jewelry & Watches, Fine Art, Fashion & Haute Couture, Sale), Trade Program button, Wishlist counter, and Account portal.",
+        "data_testid": "main-header"
+      },
+      {
+        "order": 3,
+        "name": "KineticHero",
+        "description": "Kinetic hero with masked line-by-line reveal using Framer Motion, subtle parallax background depth, dual CTAs ('Explore Curated Catalog' & 'Inquire with Specialist'), and live statistics pill ('42,000+ Vetted International Dealers').",
+        "data_testid": "hero-section"
+      },
+      {
+        "order": 4,
+        "name": "SlowEditorialMarquee",
+        "description": "Subtle organic ribbon powered by react-fast-marquee in warm alabaster stone tint (#F5F2EB) running slow continuous curation badges ('MUSEUM PROVENANCE GUARANTEED', 'INSPECTED BY GUILD APPRAISERS', 'WHITE-GLOVE ARCHIVAL CRATING', 'VERIFIED 18TH & 19TH CENTURY ATELIERS', 'PRIVATE CONCIERGE & SOURCING').",
+        "data_testid": "editorial-marquee"
+      },
+      {
+        "order": 5,
+        "name": "SeeWhatsNewCarousel",
+        "description": "Horizontal draggable & button-navigated carousel of new arrivals with high-fidelity hover reveals, category filtering pill buttons, quick-inquire modal triggers, and heart-favoriting state with toast feedback.",
+        "data_testid": "new-arrivals-carousel"
+      },
+      {
+        "order": 6,
+        "name": "YourDailyEditSpotlight",
+        "description": "Spotlight editorial feature for a single masterwork with curator notes, historical provenance breakdown, zoom view, 'Make an Offer' action, and 'Ask Dealer a Question' sheet.",
+        "data_testid": "daily-edit-spotlight"
+      },
+      {
+        "order": 7,
+        "name": "TrendingCollectionsBento",
+        "description": "Tetris-mode asymmetrical bento grid (Mode A) mixing 8-col hero card, 4-col tall cards, and 12-col panoramic highlight for End of Year Sale, Alpine Style, and Spectacular Jewels.",
+        "data_testid": "trending-collections-bento"
+      },
+      {
+        "order": 8,
+        "name": "ShopByCategoryGrid",
+        "description": "Editorial 6-card category gateway featuring micro-zoom on hover, total inventory count, and instant jump links.",
+        "data_testid": "shop-by-category"
+      },
+      {
+        "order": 9,
+        "name": "TodaysTopDeals",
+        "description": "Flash curation with real-time countdown tickers, marked-down certified originals, verified savings amount, and 'Reserve Now' flow.",
+        "data_testid": "todays-top-deals"
+      },
+      {
+        "order": 10,
+        "name": "PurchaseProtectionTrust",
+        "description": "The 6 1stdibs pillars formatted with bespoke crest icons: Authenticity Guaranteed, Full Money Back Protection, Price Matching, Verified Premier Dealers, 24-Hour Free Cancellation, and Protected Global White-Glove Delivery.",
+        "data_testid": "purchase-protection-trust"
+      },
+      {
+        "order": 11,
+        "name": "CuratorsJournalEditorial",
+        "description": "Journal section spotlighting collector stories ('How to Authenticate 1920s Art Deco Platinum', 'The Rise of Italian Mid-Century Radical Design').",
+        "data_testid": "curators-journal"
+      },
+      {
+        "order": 12,
+        "name": "NewsletterAndPrivateAccess",
+        "description": "High-conversion VIP collector invitation with interior designer / collector preference checkbox and sonner toast confirmation.",
+        "data_testid": "newsletter-section"
+      },
+      {
+        "order": 13,
+        "name": "GrandFooter",
+        "description": "Grand luxury footer with massive 'PALACE VINTAGE CRAFTS' architectural watermark (text-5xl to 6xl), four column directory (Marketplace, For Designers & Trade, About Palace, Trust & Concierge), currency selector (USD, EUR, GBP), and legal disclosures.",
+        "data_testid": "main-footer"
+      }
+    ]
+  },
+  "interactive_dialogs_and_sheets": {
+    "quick_view_modal": {
+      "trigger": "Quick view button on product cards",
+      "features": ["High-res zoomable gallery", "Provenance notes", "Dealer chat mockup", "Add to Bag", "Make an Offer dialog"]
+    },
+    "make_an_offer_modal": {
+      "trigger": "Make an Offer button on products",
+      "features": ["Starting price vs current ask", "Suggested offer chips (-10%, -15%, Custom)", "Dealer response time guarantee badge", "Offer submission with toast"]
+    },
+    "trade_program_sheet": {
+      "trigger": "Trade Program link in header & footer",
+      "features": ["Exclusive trade net pricing up to 25% off", "Dedicated trade specialist", "Custom tax exemption upload form"]
+    }
+  },
+  "motion_and_smooth_scroll": {
+    "lenis_integration": {
+      "enabled": true,
+      "parameters": {
+        "duration": 1.2,
+        "easing": "easeOutExpo",
+        "smoothTouch": false
+      }
+    },
+    "framer_motion_variants": {
+      "line_reveal": {
+        "hidden": { "opacity": 0, "y": 28 },
+        "visible": { "opacity": 1, "y": 0, "transition": { "duration": 0.8, "ease": [0.16, 1, 0.3, 1] } }
+      },
+      "stagger_container": {
+        "hidden": { "opacity": 0 },
+        "visible": { "opacity": 1, "transition": { "staggerChildren": 0.12 } }
+      },
+      "subtle_card_hover": {
+        "y": -6,
+        "transition": { "duration": 0.3, "ease": "easeOut" }
+      }
+    }
+  },
+  "instructions_to_main_agent": [
+    "1. Replace default App.js with the Palace Vintage Crafts landing page incorporating all listed sections.",
+    "2. Use the provided Google Fonts Bodoni Moda for headlines and Plus Jakarta Sans for body text.",
+    "3. Implement Lenis for smooth momentum scrolling using the installed lenis package.",
+    "4. Use all curated image URLs from Unsplash and Pexels. Never fallback to placeholder URLs or broken images.",
+    "5. Use Framer Motion for line-by-line reveal animations in the hero and section headings.",
+    "6. Ensure all interactive buttons, inputs, links, cards, tabs, and modals have explicit data-testid attributes.",
+    "7. Implement interactive states: heart favoriting (persisted in local state or React state with toast via Sonner), 'Make an Offer' modal dialog, Category filter switching, and search query filtering.",
+    "8. Keep the navigation background crystal glass with backdrop blur (never 100% transparent) so content underneath remains legible."
+  ]
+}
